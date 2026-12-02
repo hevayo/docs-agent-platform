@@ -1,0 +1,29 @@
+# Doc space manifest of AI Gateway (schemas/docspace.schema.json in the Platform).
+# Written once by tools/onboard-mkdocs/convert-api-platform.mjs.
+# A sub Doc space of AI & Agent Management since .scratch/mgmt-categories-model
+# decision 2: agent-manager's recipe copies it from wso2/docs-api-platform
+# (unified-main-common, en/docs/ai-gateway/), where its authors keep writing, so
+# its pages have no edit link here.
+schemaVersion: 1
+slug: ai-gateway
+displayName: AI Gateway
+in: ai-agent-management
+home: agent-platform
+owners:
+  team: api-management-docs
+repo: hevayo/docs-agent-platform
+editLinks: false
+issues:
+  repo: wso2/docs-api-platform
+latest: 1.2.0
+editions:
+  - id: 1.2.0
+    support: lts
+  - id: 2026.10.0
+    support: sts
+  - id: 2026.09.24
+    support: sts
+  - id: 1.1.0
+    support: lts
+  - id: 1.0.0
+    support: lts
